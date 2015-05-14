@@ -1,6 +1,8 @@
 Welcome to the ducking-octo-boo wiki!
+==
 
-Migration
+Migration Process
+==
 
 From original FreeMars:
 $ svn co ...
@@ -8,6 +10,9 @@ $ svn co ...
 From installer, get library jars: Xerces, Wizard, Log4J and JH.
 
 Create new Eclipse project.
+
+Related Projects
+==
 
 * https://javahelp.java.net/
 
